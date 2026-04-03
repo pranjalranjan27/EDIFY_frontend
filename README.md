@@ -21,5 +21,4 @@ Using an optimization engine such as **Google OR-Tools**, Edify will generate di
 
 ---
 
-*Developed by Pranjal Ranjan*  
-Frontend Developer, Leader | Team Sankalp
+*Developed by Pranjal Ranjan*
